@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['i_20o_20handling_20functions_0',['File I/O Handling Functions',['../group__apr__file__io.html',1,'']]],
+  ['id_20services_1',['User and Group ID Services',['../group__apr__user.html',1,'']]],
+  ['if_20the_20port_20is_20missing_2',['return something besides zero if the port is missing.',['../group__apr__network__io.html#autotoc_md1',1,'']]],
+  ['implementation_3',['Skip list implementation',['../group__apr__skiplist.html',1,'']]],
+  ['implementations_4',['implementations',['../group__apr__ring.html',1,'Ring Macro Implementations'],['../group___a_p_r___strings___snprintf.html',1,'snprintf implementations']]],
+  ['in_5',['in',['../structapr__proc__t.html#a914bda8939f9d17c9e2f238683fb994b',1,'apr_proc_t']]],
+  ['in_5faddr_6',['in_addr',['../structin__addr.html',1,'']]],
+  ['ind_7',['ind',['../structapr__getopt__t.html#ab04d49d670f095c3244dc9792b70ff07',1,'apr_getopt_t']]],
+  ['index_8',['index',['../structapr__memnode__t.html#a6188325f9e1cbcafcb0a65b7e41881a1',1,'apr_memnode_t']]],
+  ['information_9',['File Information',['../group__apr__file__info.html',1,'']]],
+  ['initialization_20and_20termination_10',['Library initialization and termination',['../group__apr__library.html',1,'']]],
+  ['inode_11',['inode',['../structapr__finfo__t.html#a73aebb666ddc391d53a871802c27eed6',1,'apr_finfo_t']]],
+  ['interleave_12',['interleave',['../structapr__getopt__t.html#a771dbef87345c731845dd63723fb34db',1,'apr_getopt_t']]],
+  ['internal_20apr_20support_20functions_13',['Internal APR support functions',['../group__apr__support.html',1,'']]],
+  ['internal_20memory_20allocation_14',['Internal Memory Allocation',['../group__apr__allocator.html',1,'']]],
+  ['invoked_15',['invoked',['../structapr__proc__t.html#a72ed1c58c3f08ffa7202fa80e870cd54',1,'apr_proc_t']]],
+  ['iovec_20size_16',['{_full} max iovec size',['../group__apr__file__writev.html',1,'']]],
+  ['ip_20multicast_17',['IP Multicast',['../group__apr__mcast.html',1,'']]],
+  ['ip_20protocol_20definitions_20for_20use_20when_20creating_20sockets_18',['IP Protocol Definitions for use when creating sockets',['../group___i_p___proto.html',1,'']]],
+  ['ipaddr_5flen_19',['ipaddr_len',['../structapr__sockaddr__t.html#a81be21b2eb968b83ca36183213c99867',1,'apr_sockaddr_t']]],
+  ['ipaddr_5fptr_20',['ipaddr_ptr',['../structapr__sockaddr__t.html#a6e1b71121ada4047acde36c6777b5442',1,'apr_sockaddr_t']]],
+  ['is_20a_20legal_20port_20per_20rfc_201700_20this_20should_21',['FIXME: 0 is a legal port (per RFC 1700). this should',['../group__apr__network__io.html#autotoc_md0',1,'']]],
+  ['is_20missing_22',['return something besides zero if the port is missing.',['../group__apr__network__io.html#autotoc_md1',1,'']]],
+  ['is_5fdev_23',['is_dev',['../structapr__version__t.html#aadc878af1010faa53e365e1142c81ced',1,'apr_version_t']]]
+];

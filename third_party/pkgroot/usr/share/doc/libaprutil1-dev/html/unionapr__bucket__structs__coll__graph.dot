@@ -1,0 +1,25 @@
+digraph "apr_bucket_structs"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  Node1 [id="Node000001",label="apr_bucket_structs",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip=" "];
+  Node2 -> Node1 [id="edge1_Node000001_Node000002",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" b",fontcolor="grey" ];
+  Node2 [id="Node000002",label="apr_bucket",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$structapr__bucket.html",tooltip=" "];
+  Node3 -> Node2 [id="edge2_Node000002_Node000003",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" type",fontcolor="grey" ];
+  Node3 [id="Node000003",label="apr_bucket_type_t",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$structapr__bucket__type__t.html",tooltip=" "];
+  Node4 -> Node1 [id="edge3_Node000001_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" heap",fontcolor="grey" ];
+  Node4 [id="Node000004",label="apr_bucket_heap",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$structapr__bucket__heap.html",tooltip=" "];
+  Node5 -> Node4 [id="edge4_Node000004_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" refcount",fontcolor="grey" ];
+  Node5 [id="Node000005",label="apr_bucket_refcount",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$structapr__bucket__refcount.html",tooltip=" "];
+  Node6 -> Node1 [id="edge5_Node000001_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" pool",fontcolor="grey" ];
+  Node6 [id="Node000006",label="apr_bucket_pool",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$structapr__bucket__pool.html",tooltip=" "];
+  Node4 -> Node6 [id="edge6_Node000006_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" heap",fontcolor="grey" ];
+  Node7 -> Node1 [id="edge7_Node000001_Node000007",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" mmap",fontcolor="grey" ];
+  Node7 [id="Node000007",label="apr_bucket_mmap",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$structapr__bucket__mmap.html",tooltip=" "];
+  Node5 -> Node7 [id="edge8_Node000007_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" refcount",fontcolor="grey" ];
+  Node8 -> Node1 [id="edge9_Node000001_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" file",fontcolor="grey" ];
+  Node8 [id="Node000008",label="apr_bucket_file",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$structapr__bucket__file.html",tooltip=" "];
+  Node5 -> Node8 [id="edge10_Node000008_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" refcount",fontcolor="grey" ];
+}

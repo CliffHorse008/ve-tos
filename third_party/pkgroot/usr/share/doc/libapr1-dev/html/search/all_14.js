@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['table_20and_20array_20functions_0',['Table and Array Functions',['../group__apr__tables.html',1,'']]],
+  ['tables_1',['Hash Tables',['../group__apr__hash.html',1,'']]],
+  ['termination_2',['Library initialization and termination',['../group__apr__library.html',1,'']]],
+  ['tests_3',['Status Value Tests',['../group___a_p_r___s_t_a_t_u_s___i_s.html',1,'']]],
+  ['the_20environment_4',['Functions for manipulating the environment',['../group__apr__env.html',1,'']]],
+  ['the_20port_20is_20missing_5',['return something besides zero if the port is missing.',['../group__apr__network__io.html#autotoc_md1',1,'']]],
+  ['this_20should_6',['FIXME: 0 is a legal port (per RFC 1700). this should',['../group__apr__network__io.html#autotoc_md0',1,'']]],
+  ['thread_20mutex_20routines_7',['Thread Mutex Routines',['../group__apr__thread__mutex.html',1,'']]],
+  ['thread_20portability_20routines_8',['Thread portability Routines',['../group__apr__os__thread.html',1,'']]],
+  ['threads_20and_20process_20functions_9',['Threads and Process Functions',['../group__apr__thread__proc.html',1,'']]],
+  ['time_20routines_10',['Time Routines',['../group__apr__time.html',1,'']]],
+  ['tm_5fgmtoff_11',['tm_gmtoff',['../structapr__time__exp__t.html#a1102ca16ed70b1c707473431eed58d7b',1,'apr_time_exp_t']]],
+  ['tm_5fhour_12',['tm_hour',['../structapr__time__exp__t.html#a2dbab1d10ed6234c8e9e714e13b7911c',1,'apr_time_exp_t']]],
+  ['tm_5fisdst_13',['tm_isdst',['../structapr__time__exp__t.html#a4d899f1fb9fde3c6b6893941fa81b1c8',1,'apr_time_exp_t']]],
+  ['tm_5fmday_14',['tm_mday',['../structapr__time__exp__t.html#a6c09a274f011841e9e988c3c9504848a',1,'apr_time_exp_t']]],
+  ['tm_5fmin_15',['tm_min',['../structapr__time__exp__t.html#a56a380db482ba5b2bef43351faad27fb',1,'apr_time_exp_t']]],
+  ['tm_5fmon_16',['tm_mon',['../structapr__time__exp__t.html#a746f38956dfeb6be3bd17282791e3577',1,'apr_time_exp_t']]],
+  ['tm_5fsec_17',['tm_sec',['../structapr__time__exp__t.html#a2c29c99a75b55237917cb05ebae6706c',1,'apr_time_exp_t']]],
+  ['tm_5fusec_18',['tm_usec',['../structapr__time__exp__t.html#ac5f11e3c1f5a30d357df2108296a8d30',1,'apr_time_exp_t']]],
+  ['tm_5fwday_19',['tm_wday',['../structapr__time__exp__t.html#a57e892bbf3c52df34dcff2c6a9f1adbf',1,'apr_time_exp_t']]],
+  ['tm_5fyday_20',['tm_yday',['../structapr__time__exp__t.html#aa15c7ab0d7e2a974e89cc1470f1583ab',1,'apr_time_exp_t']]],
+  ['tm_5fyear_21',['tm_year',['../structapr__time__exp__t.html#a35c32245be49279a6689e34bcd6e534a',1,'apr_time_exp_t']]],
+  ['trailers_22',['trailers',['../structapr__hdtr__t.html#a538387cfa0065abc2bfa6ba7393fa3ee',1,'apr_hdtr_t']]],
+  ['type_23',['type',['../structapr__os__sock__info__t.html#a248fb394cd644b31619f44de0936aa04',1,'apr_os_sock_info_t']]],
+  ['types_24',['File Lock Types',['../group__apr__file__lock__types.html',1,'']]]
+];

@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['f_0',['f',['../unionapr__descriptor.html#a69d605f2bb33b05ceedb3d95b744ca7e',1,'apr_descriptor']]],
+  ['family_1',['family',['../structapr__sockaddr__t.html#ac17f6e803928cfc29069a6e62dcb3a52',1,'apr_sockaddr_t::family'],['../structapr__os__sock__info__t.html#aa29fd0cf57b0b5e3559961f068fa8b7e',1,'apr_os_sock_info_t::family']]],
+  ['file_20attribute_20flags_2',['File Attribute Flags',['../group__apr__file__attrs__set__flags.html',1,'']]],
+  ['file_20i_20o_20handling_20functions_3',['File I/O Handling Functions',['../group__apr__file__io.html',1,'']]],
+  ['file_20information_4',['File Information',['../group__apr__file__info.html',1,'']]],
+  ['file_20lock_20types_5',['File Lock Types',['../group__apr__file__lock__types.html',1,'']]],
+  ['file_20open_20flags_20routines_6',['File Open Flags/Routines',['../group__apr__file__open__flags.html',1,'']]],
+  ['file_20permissions_20flags_7',['File Permissions flags',['../group__apr__file__permissions.html',1,'']]],
+  ['file_20seek_20flags_8',['File Seek Flags',['../group__apr__file__seek__flags.html',1,'']]],
+  ['filehand_9',['filehand',['../structapr__finfo__t.html#a7858e3d9c5f6ed062d9ff7f5c79b6336',1,'apr_finfo_t']]],
+  ['filename_20matching_20functions_10',['Filename Matching Functions',['../group__apr__fnmatch.html',1,'']]],
+  ['filepath_20manipulation_20functions_11',['Filepath Manipulation Functions',['../group__apr__filepath.html',1,'']]],
+  ['filetype_12',['filetype',['../structapr__finfo__t.html#a274ae0dd60b59182c2e0134bc9a09a20',1,'apr_finfo_t']]],
+  ['first_5favail_13',['first_avail',['../structapr__memnode__t.html#a863e7980225e46678881271c4c803e4c',1,'apr_memnode_t']]],
+  ['fixme_3a_200_20is_20a_20legal_20port_20per_20rfc_201700_20this_20should_14',['FIXME: 0 is a legal port (per RFC 1700). this should',['../group__apr__network__io.html#autotoc_md0',1,'']]],
+  ['flags_15',['flags',['../group__apr__file__attrs__set__flags.html',1,'File Attribute Flags'],['../group__apr__file__permissions.html',1,'File Permissions flags'],['../group__apr__file__seek__flags.html',1,'File Seek Flags'],['../group___a_p_r___o_c.html',1,'Other Child Flags'],['../group__pollflags.html',1,'Pollset Flags']]],
+  ['flags_20routines_16',['File Open Flags/Routines',['../group__apr__file__open__flags.html',1,'']]],
+  ['fname_17',['fname',['../structapr__finfo__t.html#acfed83ab2943ee7a58a215aa1cfd9e47',1,'apr_finfo_t']]],
+  ['for_20manipulating_20the_20environment_18',['Functions for manipulating the environment',['../group__apr__env.html',1,'']]],
+  ['for_20use_20when_20creating_20sockets_19',['IP Protocol Definitions for use when creating sockets',['../group___i_p___proto.html',1,'']]],
+  ['free_5findex_20',['free_index',['../structapr__memnode__t.html#af63769f30f6eb9d72e4b24050bd7a9d9',1,'apr_memnode_t']]],
+  ['functions_21',['functions',['../group__apr__cstr.html',1,'C (POSIX) locale string functions'],['../group__apr__ctype.html',1,'ctype functions'],['../group__apr__dir.html',1,'Directory Manipulation Functions'],['../group___a_p_r___util___escaping.html',1,'Escape functions'],['../group__apr__file__io.html',1,'File I/O Handling Functions'],['../group__apr__fnmatch.html',1,'Filename Matching Functions'],['../group__apr__filepath.html',1,'Filepath Manipulation Functions'],['../group__apr__support.html',1,'Internal APR support functions'],['../group__apr__pools.html',1,'Memory Pool Functions'],['../group__apr__perms__set.html',1,'Object permission set functions'],['../group___pool_cleanup.html',1,'Pool Cleanup Functions'],['../group___pool_debug.html',1,'Pool Debugging functions'],['../group__apr__random.html',1,'Random Functions'],['../group__apr__file__stat.html',1,'Stat Functions'],['../group__apr__tables.html',1,'Table and Array Functions'],['../group__apr__thread__proc.html',1,'Threads and Process Functions']]],
+  ['functions_20for_20manipulating_20the_20environment_22',['Functions for manipulating the environment',['../group__apr__env.html',1,'']]]
+];
